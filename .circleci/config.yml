@@ -2,7 +2,7 @@ version: 2.1
 parameters:
   context_name:
     type: string
-    default: "<< pipeline.git.branch >>"
+    default: z7-stage
 workflows:
   test:
     jobs:
